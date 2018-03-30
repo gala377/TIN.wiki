@@ -5,4 +5,4 @@ Urządzenia przechowują zmienne statyczne w pamięciach ulotnej i nieulotnej. Z
 
 
 # Strony etapów
-[Etap 1 ](https://github.com/gala377/TIN/wiki/Etap-1)
+[Etap 1 ](https://github.com/gala377/TIN/wiki/Etap-1) - do 15 kwietnia 
