@@ -1,3 +1,7 @@
+# Strona Wytrębowicza
+
+http://staff.ii.pw.edu.pl/~jwt/tin_info.html
+
 # Nasze zadanie
 
 6. System komunikacji tolerujący zaniki zasilania urządzeń.
