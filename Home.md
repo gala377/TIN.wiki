@@ -1,4 +1,4 @@
-# Strona Wytrębowicza
+# Strona z projektami
 
 http://staff.ii.pw.edu.pl/~jwt/tin_info.html
 
