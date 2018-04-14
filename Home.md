@@ -16,4 +16,4 @@ Urządzenia przechowują zmienne statyczne w pamięciach ulotnej i nieulotnej. Z
 ![](https://tse2.mm.bing.net/th?id=OIP.oNnHHZdAYexy0F4ZCk1XoAHaHa&pid=15.1)
 ![](http://www.bticino.com/wp-content/uploads/2015/09/german-std-socket-outlet-am54403-2.jpg)
 ![](http://image.shutterstock.com/z/stock-photo-north-american-standard-volt-electric-wall-power-outlet-socket-plug-receptacle-with-ground-and-22371964.jpg)
-
+![](https://simplyinsecondlife.files.wordpress.com/2010/10/simply-frame-wanna-plug-me-male-plugs-vendor-display-2.jpg)
