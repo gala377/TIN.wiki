@@ -145,6 +145,76 @@ Wybieramy to sortowanie, które uważamy, że ma większy sens.
 W miarę możliwości używamy typów, które zawsze mają taki sam rozmiar na różnych architekturach, więc
 `int` odpada. Zamiast tego proszę o `std::int32_t` i odpowiedniki jak potrzebujemy czegoś innego. 
 
+Nie nawalamy w kodzie `auto` jak powaleni XD. Jasne można, ale potrafi to ukryć informacje o typie, które są przydatne. Przykład dobrego użycia `auto`:
+```
+for(const auto& el : collection) {
+    ...
+}
+```
+Albo:
+```
+// Instead of
+Syntax::Lexer::Token::Type type = token.type();
+// we can use
+auto type = token.type()
+// we clearly see that the type of variable type is Token::Type
+```
+## Fory, ify, while, elsy
+ogólnie
+
+```
+// for collections use ranges
+for(const auto el : collection) { .. }
+// folding on the same line
+if(cond) {
+    ...
+} else  if(cond) {
+   ...
+} else {
+   ...
+}
+
+while(cond) {
+    ...
+}
+```
+Ogólnie nie jestem zwolennikiem konstrukcji:
+```
+if(cond)
+   single_instruction();
+
+for(int i=0; i < n; ++i)
+   process(i);
+```
+Sam raczej psizę
+```
+if(cond) {
+   single_instruction();
+}
+
+for(int i=0; i < n; ++i) {
+   process(i);
+}
+```
+Ale tego już nie wymuszam i to możecie robić jak chcecie :P 
+
+C++17 ma jeszcze takie fajne rzeczy jak:
+```
+// in if and switch initialization
+if(auto it = collecion.find(value); it != collection.end()) {
+    ...
+}
+switch(auto data = token.data(); data.type()) {
+    ...
+}
+// Structure bindings
+for(const auto&[key, value]: my_map) {
+    ...
+}
+```
+Ale zanim zaczniemy ich używac dowiedzmy się czy będziemy pokazywać na własnych komputerach XDD
+
+Przy range loopach pamiętamy o takich funkcjach jak std::for_each, std::transform a lambdami :P, czasami nie warto pisać 3 linijek, jako można to zrobić w jednej przekazując lambdę.
 ## zmienne
 snake_case - czyli_zawsze_z_małej_i_rozdzielamy_znakiem `_`
 
@@ -184,4 +254,38 @@ Ale nie korzystamy z każdego featura C++ - jak gdzieś zobaczę
 auto myFunction() { ... }
 ```
 to łeb ukręcę XD 
+
+## Klasy
+
+Case - TutajTeżWiemyOCoChodzi
+
+O grupowaniu już wspominałem. Zasada pojedyńczej odpowiedzialności też.
+
+Pamiętamy o inicjalizacji przy konstruktorze czyli.
+Nie 
+```
+Lexer::Lexer(Source& source) {
+    _source = source 
+}
+```
+Tylko
+```
+Lexer::Lexer(Source& source) : _source(source) { ... }
+```
+
+Pamiętamy o konstruktorze kopiującym i przenoszącym (przypisania też)
+```
+MyClass(const Myclass& other);  // copy
+MyClass(MyClass&& other);  // move
+
+MyClass& operator=(const MyClass& other);
+MyClass& operator=(MyClass&& other);
+```
+pamiętamy o tym, że one tworzą się automatycznie, więc warto się zastanowić czy na pewno je chcemy i czy przypadkiem nie przydałoby się ich nadpisać.
+Jak nie chcemy
+```
+MyClass(MyClass&& other) = delete;  
+```
+Zastanawiamy się czy na pewno chcemy oznaczyć zmienne jako `private`, to taki nawyk, a może `protected` będzie lepsze. 
+
 
