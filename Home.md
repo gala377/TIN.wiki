@@ -4,7 +4,7 @@ http://staff.ii.pw.edu.pl/~jwt/tin_info.html
 
 # W ramach projektu
 
-[Coding Guideline](https://github.com/gala377/TIN/wiki/Coding-Guideline)
+[Coding Guideline](https://github.com/gala377/TIN/wiki/Coding-Quideline)
 
 # Nasze zadanie
 
