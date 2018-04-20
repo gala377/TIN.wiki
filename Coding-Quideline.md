@@ -214,7 +214,7 @@ for(const auto&[key, value]: my_map) {
 ```
 Ale zanim zaczniemy ich używac dowiedzmy się czy będziemy pokazywać na własnych komputerach XDD
 
-Przy range loopach pamiętamy o takich funkcjach jak std::for_each, std::transform a lambdami :P, czasami nie warto pisać 3 linijek, jako można to zrobić w jednej przekazując lambdę.
+Przy range loopach pamiętamy o takich funkcjach jak `std::for_each`, `std::transform` z lambdami :P, czasami nie warto pisać 3 linijek, jako można to zrobić w jednej przekazując lambdę.
 ## zmienne
 snake_case - czyli_zawsze_z_małej_i_rozdzielamy_znakiem `_`
 
