@@ -34,7 +34,7 @@ Ogólnie jak funkcja przyjmuje więcej niż 2 parametry to prawdopodobnie jest z
 Zwracanie przez argument jest tak bardzo C98 i tak bardzo fuuuj. Nie robimy tego. Chyba, że ma sens.
 *Patrz kopiowanie dużego obiektu*
 
-Dobra funkcja ma około 20 linijek. Tyle w temacie.
+Dobra funkcja ma max około 20 linijek. Tyle w temacie.
 
 ## Grupowanie logiczne
 
