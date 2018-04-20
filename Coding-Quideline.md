@@ -291,22 +291,22 @@ Zastanawiamy się czy na pewno chcemy oznaczyć zmienne jako `private`, to taki 
 
 ## Namespacy
 
-Ogólnie używamym nie boimy się. Namespacy pozwalają na ładne grupowanie logiczne klas i funkcji i nie musimy się tak bardzo przejmować kolizjami nazw. Plus od razu widać z jakiego modułu co jest. Np.
+Ogólnie używamy, nie boimy się. Namespacy pozwalają na ładne grupowanie logiczne klas i funkcji. Nie musimy też tak bardzo przejmować się kolizjami nazw. Plus od razu widać z jakiego modułu co jest. Np.
 
 ```
 // without namespaces
 // we need to add 'json' and 'base64' at the
-// beginning of function names to avoid name collision
+// beginning of function names to avoid name collisions
 // like in C
 auto header = jsonDecode(response['header']);
 auto content = base64Decode(response['body']);
 
 // with namespaces
 auto header = json::decode(response['header']);
-auto content = base64::decode(response['body'])
+auto content = base64::decode(response['body']);
 
 ```
-Np i namespacy ładnie podzielą nasz projekt na moduły
+i namespacy ładnie podzielą nasz projekt na moduły
 ```
 Factory::
 Queue::
