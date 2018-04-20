@@ -3,4 +3,4 @@
 Odbyła się i było całkiem spoko.
 
 Osoby zasłużone:
-Jakub Gajownik
+Jakub Gajownik - jako jedyny coś zrobił XD 
