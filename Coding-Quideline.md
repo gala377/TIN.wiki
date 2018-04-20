@@ -21,6 +21,21 @@ Czyli okej jest użycie zmiennej o nazwie `curr` w krótkiej pętli, ale nie jak
 Nazwy klas powinny określać rolę klasy np. `PacketBuilder` - jeżeli to ta klasa robi, albo `TCPSocket` - jeżeli tym ta klasa jest. Nazwy takie jak `Manager` nic nie mówią, staramy się ich unikać.
 Jeżeli klasa realizuje jakąś strukturę danych albo wzorzec projektowy, to nie ma co się wysilać na fancy nazwy typu `CarCreator` lepiej użyć nazwy wzorca `CarFactory`.
 
+## Pojedyńcza odpowiedzialność
+
+Pamiętamy, że klasy i funkcje obejmuje zasada pojedyńczej odpowiedzialności. Mają robić tylko jedną rzecz i mają ją robić dobrze.
+
+Pamiętamy też, że metoda nie musi wiedzieć wiecej niż musi. Tak samo klasy. Nie przesyłamy przez argument całego obiektu jeżeli używamy tylko z niego jednego parametru. 
+
+Ogólnie jak funkcja przyjmuje więcej niż 2 parametry to prawdopodobnie jest zbyt skomplikowana i robi za dużo.
+
+## Coś więcej o funkcjach.
+
+Zwracanie przez argument jest tak bardzo C98 i tak bardzo fuuuj. Nie robimy tego. Chyba, że ma sens.
+*Patrz kopiowanie dużego obiektu*
+
+Dobra funkcja ma około 20 linijek. Tyle w temacie.
+
 ## Grupowanie logiczne
 
 Grupujcie klasy i funckcje w namespacy jeżeli to grupowanie ma sens. Unikamy takiej sytuacji:
@@ -105,6 +120,7 @@ private:
     // Reading information
     std::uint32_t _file_line = 0;
     std::uint32_t _in_line_position = 0;
+
     char _last_read_ch = '\0';
 };
 ```
@@ -122,3 +138,39 @@ Jest zapisane w kolejności złożoności bo każda kolejna metoda rozszerza kol
 ```
 Jest zapisane w kolejności zależności, bo `_is_file_opened` jest zależny od `_file`.
 Wybieramy to sortowanie, które uważamy, że ma większy sens. 
+
+# Jak piszemy
+
+## typy
+W miarę możliwości używamy typów, które zawsze mają taki sam rozmiar na różnych architekturach, więc
+`int` odpada. Zamiast tego proszę o `std::int32_t` i odpowiedniki jak potrzebujemy czegoś innego. 
+
+## zmienne
+snake_case - czyli_zawsze_z_małej_i_rozdzielamy_znakiem `_`
+
+Zmienne prywatne/chronione zaczynamy od znaku `_`, jak w kodzie wyżej. 
+
+## funkcje, metody
+camelCase - każdyChybaWieOCoMiChodziPrawda?
+
+Rozpoczęcie bloku w tym samym co definicja funkcji. Czyli od teraz uważacie, że 
+```
+void doNothing() {
+    ...
+}
+```
+jest jedynym możliwym sposobem pisania i jak ktoś uważa inaczej to nie ma racji.
+
+Łamiemy argumenty jeżeli linia wychodzi za długa.
+```
+std::uint64_t doesNothingWithManyParameters(
+                          std::string name,
+                          std::ostream out,
+                          TestCase test,
+                          Flags flags) {
+         ....
+}
+```
+Ale staramy się unikać funkcji przyjmujących więcej niż 2 parametry. Im więcej parametrów przyjmuje funkcja tym więcej robi, a pamiętamy o tym, że funkcja ma się zajmować tylko jedną rzeczą.
+
+
