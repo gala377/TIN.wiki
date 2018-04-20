@@ -173,4 +173,15 @@ std::uint64_t doesNothingWithManyParameters(
 ```
 Ale staramy się unikać funkcji przyjmujących więcej niż 2 parametry. Im więcej parametrów przyjmuje funkcja tym więcej robi, a pamiętamy o tym, że funkcja ma się zajmować tylko jedną rzeczą.
 
+## C++ rzeczy do funkcji
+
+PLS używamy `const`, referencji (`&`) i rvalue(`&&`), bo to są jedne z sensowniejszych rzeczy w tym języku. Pamiętamy o `std::move`, a w przypadku templatów o `std::forward`.
+
+Uważamy an to kiedy obiekt się kopiuje, a kiedy jest przenoszony, bo zachowanie może być inne w zależności co zrobicie. 
+
+Ale nie korzystamy z każdego featury C++ - jak gdzieś zobaczę
+```
+auto myFunction() { ... }
+```
+to łeb ukręcę XD 
 
