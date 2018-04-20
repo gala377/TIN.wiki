@@ -2,6 +2,10 @@
 
 http://staff.ii.pw.edu.pl/~jwt/tin_info.html
 
+# W ramach projektu
+
+[Coding Guideline](https://github.com/gala377/TIN/wiki/Coding-Guideline)
+
 # Nasze zadanie
 
 6. System komunikacji tolerujący zaniki zasilania urządzeń.
@@ -9,4 +13,5 @@ Urządzenia przechowują zmienne statyczne w pamięciach ulotnej i nieulotnej. Z
 
 
 # Strony etapów
-[Etap 1 ](https://github.com/gala377/TIN/wiki/Etap-1) - do 15 kwietnia 
+[Etap 1 ](https://github.com/gala377/TIN/wiki/Etap-1) - już po
+[Etap 2 ](https://github.com/gala377/TIN/wiki/Etap-2) - już po  
