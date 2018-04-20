@@ -25,7 +25,7 @@ Jeżeli klasa realizuje jakąś strukturę danych albo wzorzec projektowy, to ni
 
 Pamiętamy, że klasy i funkcje obejmuje zasada pojedyńczej odpowiedzialności. Mają robić tylko jedną rzecz i mają ją robić dobrze.
 
-Pamiętamy też, że metoda nie musi wiedzieć wiecej niż musi. Tak samo klasy. Nie przesyłamy przez argument całego obiektu jeżeli używamy tylko z niego jednego parametru. 
+Pamiętamy też, że metoda nie musi wiedzieć wiecej niż musi. Tak samo klasy. Nie przesyłamy przez argument całego obiektu jeżeli używamy z niego tylko jednego parametru. 
 
 Ogólnie jak funkcja przyjmuje więcej niż 2 parametry to prawdopodobnie jest zbyt skomplikowana i robi za dużo.
 
