@@ -247,7 +247,7 @@ Ale staramy się unikać funkcji przyjmujących więcej niż 2 parametry. Im wi�
 
 PLS używamy `const`, referencji (`&`) i rvalue(`&&`), bo to są jedne z sensowniejszych rzeczy w tym języku. Pamiętamy o `std::move`, a w przypadku templatów o `std::forward`.
 
-Uważamy an to kiedy obiekt się kopiuje, a kiedy jest przenoszony, bo zachowanie może być inne w zależności co zrobicie. 
+Uważamy no to kiedy obiekt się kopiuje, a kiedy jest przenoszony, bo zachowanie może być inne w zależności co zrobicie. 
 
 Ale nie korzystamy z każdego featura C++ - jak gdzieś zobaczę
 ```
