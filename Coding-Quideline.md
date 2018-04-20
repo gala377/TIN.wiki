@@ -179,7 +179,7 @@ PLS używamy `const`, referencji (`&`) i rvalue(`&&`), bo to są jedne z sensown
 
 Uważamy an to kiedy obiekt się kopiuje, a kiedy jest przenoszony, bo zachowanie może być inne w zależności co zrobicie. 
 
-Ale nie korzystamy z każdego featury C++ - jak gdzieś zobaczę
+Ale nie korzystamy z każdego featura C++ - jak gdzieś zobaczę
 ```
 auto myFunction() { ... }
 ```
